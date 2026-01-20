@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda Urbana - Tienda de Ropa</title>
+    
+    <!-- Librerías CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600;800&family=Raleway:wght@300;400;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <i class="fas fa-tshirt"></i> Moda Urbana
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categorias">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ofertas">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light ms-2" id="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge bg-danger" id="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section con Swiper -->
+    <section id="inicio" class="hero-section">
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="hero-content">
+                        <img src="img/colourful-shopping-vibes-full-length-portraits-smiling-brunette-woman-hat-bright-clothes-with-shopping-bags-running.jpg" alt="Moda Urbana" class="hero-image">
+                        <div class="hero-overlay">
+                            <div class="container h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6">
+                                        <h1 class="display-4 fw-bold text-white mb-4 animate__animated animate__fadeInLeft">Descubre tu Estilo Único</h1>
+                                        <p class="lead text-white mb-4 animate__animated animate__fadeInLeft animate__delay-1s">Las últimas tendencias en moda urbana con la mejor calidad y diseño</p>
+                                        <div class="animate__animated animate__fadeInUp animate__delay-2s">
+                                            <button class="btn btn-primary btn-lg me-3" onclick="scrollToSection('productos')">
+                                                <i class="fas fa-shopping-bag"></i> Comprar Ahora
+                                            </button>
+                                            <button class="btn btn-outline-light btn-lg">
+                                                <i class="fas fa-play-circle"></i> Ver Catálogo
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-content">
+                        <img src="img/portrait-young-couple-yellow.jpg" alt="Moda en Pareja" class="hero-image">
+                        <div class="hero-overlay">
+                            <div class="container h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6">
+                                        <h1 class="display-4 fw-bold text-white mb-4 animate__animated animate__fadeInRight">Estilo para Compartir</h1>
+                                        <p class="lead text-white mb-4 animate__animated animate__fadeInRight animate__delay-1s">Encuentra los looks perfectos para compartir con tu pareja</p>
+                                        <div class="animate__animated animate__fadeInUp animate__delay-2s">
+                                            <button class="btn btn-primary btn-lg me-3" onclick="scrollToSection('productos')">
+                                                <i class="fas fa-heart"></i> Ver Colección
+                                            </button>
+                                            <button class="btn btn-outline-light btn-lg">
+                                                <i class="fas fa-tag"></i> Ofertas
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-content">
+                        <img src="img/still-life-spring-wardrobe-switch.jpg" alt="Nueva Temporada" class="hero-image">
+                        <div class="hero-overlay">
+                            <div class="container h-100">
+                                <div class="row h-100 align-items-center">
+                                    <div class="col-lg-6">
+                                        <h1 class="display-4 fw-bold text-white mb-4 animate__animated animate__fadeInUp">Nueva Temporada</h1>
+                                        <p class="lead text-white mb-4 animate__animated animate__fadeInUp animate__delay-1s">Renueva tu armario con las últimas tendencias de la temporada</p>
+                                        <div class="animate__animated animate__fadeInUp animate__delay-2s">
+                                            <button class="btn btn-primary btn-lg me-3" onclick="scrollToSection('productos')">
+                                                <i class="fas fa-sparkles"></i> Novedades
+                                            </button>
+                                            <button class="btn btn-outline-light btn-lg">
+                                                <i class="fas fa-percentage"></i> Descuentos
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <!-- Categorías -->
+    <section id="categorias" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center text-white mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Categorías</h2>
+                <p class="lead">Explora nuestras colecciones</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 animate__animated animate__zoomIn animate__delay-1s">
+                    <div class="category-card text-center">
+                        <div class="category-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h4>Camisetas</h4>
+                        <p>Estilos modernos y cómodos</p>
+                    </div>
+                </div>
+                <div class="col-md-3 animate__animated animate__zoomIn animate__delay-2s">
+                    <div class="category-card text-center">
+                        <div class="category-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4>Pantalones</h4>
+                        <p>Perfectos para cualquier ocasión</p>
+                    </div>
+                </div>
+                <div class="col-md-3 animate__animated animate__zoomIn animate__delay-3s">
+                    <div class="category-card text-center">
+                        <div class="category-icon">
+                            <i class="fas fa-hat-cowboy"></i>
+                        </div>
+                        <h4>Accesorios</h4>
+                        <p>Complementos únicos</p>
+                    </div>
+                </div>
+                <div class="col-md-3 animate__animated animate__zoomIn animate__delay-4s">
+                    <div class="category-card text-center">
+                        <div class="category-icon">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                        <h4>Calzado</h4>
+                        <p>Confort y estilo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros con Swiper -->
+    <section id="nosotros" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Sobre Nosotros</h2>
+                <p class="lead">Conoce la historia detrás de Moda Urbana</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="swiper aboutSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="img/woman-showing-clothes-customer.jpg" alt="Nuestra Tienda" class="img-fluid rounded-3">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/pexels-fizaguirre-29920855.jpg" alt="Nuestro Equipo" class="img-fluid rounded-3">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/pexels-deniz-karbas-721197515-35728503.jpg" alt="Nuestros Clientes" class="img-fluid rounded-3">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="animate__animated animate__fadeInRight">
+                        <h3 class="mb-4">Más que una tienda, una experiencia</h3>
+                        <p class="mb-3">En Moda Urbana, creemos que la ropa es una forma de expresión. Desde nuestros inicios en 2015, nos hemos dedicado a traer las últimas tendencias de la moda urbana a tu alcance.</p>
+                        <p class="mb-4">Nuestra misión es ofrecerte prendas de alta calidad que te hagan sentir único y seguro, sin comprometer tu presupuesto.</p>
+                        
+                        <div class="row g-3 mb-4">
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="feature-icon me-3">
+                                        <i class="fas fa-award"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-0">Calidad Premium</h5>
+                                        <small class="text-muted">Materiales seleccionados</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="feature-icon me-3">
+                                        <i class="fas fa-truck"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-0">Envío Rápido</h5>
+                                        <small class="text-muted">Entrega en 24-48h</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="feature-icon me-3">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-0">Garantía</h5>
+                                        <small class="text-muted">30 días de devolución</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="feature-icon me-3">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-0">Soporte 24/7</h5>
+                                        <small class="text-muted">Siempre disponibles</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-play-circle"></i> Ver Nuestra Historia
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Nuestros Productos</h2>
+                <p class="lead">Las mejores prendas para ti</p>
+            </div>
+            
+            <!-- Filtros -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="filter-section p-3">
+                        <div class="row g-3">
+                            <div class="col-md-3 col-sm-6">
+                                <label class="form-label fw-bold">Categoría</label>
+                                <select class="form-select" id="category-filter">
+                                    <option value="todos">Todas las categorías</option>
+                                    <option value="camisetas">Camisetas</option>
+                                    <option value="pantalones">Pantalones</option>
+                                    <option value="vestidos">Vestidos</option>
+                                    <option value="chaquetas">Chaquetas</option>
+                                    <option value="deportivo">Deportivo</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 col-sm-6">
+                                <label class="form-label fw-bold">Talla</label>
+                                <select class="form-select" id="size-filter">
+                                    <option value="">Todas las tallas</option>
+                                    <option value="XS">XS</option>
+                                    <option value="S">S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 col-sm-6">
+                                <label class="form-label fw-bold">Color</label>
+                                <select class="form-select" id="color-filter">
+                                    <option value="">Todos los colores</option>
+                                    <option value="negro">Negro</option>
+                                    <option value="blanco">Blanco</option>
+                                    <option value="azul">Azul</option>
+                                    <option value="rojo">Rojo</option>
+                                    <option value="verde">Verde</option>
+                                    <option value="gris">Gris</option>
+                                    <option value="beige">Beige</option>
+                                    <option value="rosa">Rosa</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 col-sm-6">
+                                <label class="form-label fw-bold">Ordenar por</label>
+                                <div class="d-flex gap-2">
+                                    <select class="form-select flex-grow-1" id="sort-select">
+                                        <option value="default">Relevancia</option>
+                                        <option value="price-low">Precio: Menor a Mayor</option>
+                                        <option value="price-high">Precio: Mayor a Menor</option>
+                                        <option value="name">Nombre A-Z</option>
+                                    </select>
+                                    <button class="btn btn-outline-secondary" id="clear-filters" title="Limpiar filtros">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Productos -->
+            <div class="row g-4" id="products-grid">
+                <!-- Los productos se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas Especiales -->
+    <section id="ofertas" class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Ofertas Especiales</h2>
+                <p class="lead">Aprovecha nuestros descuentos exclusivos</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="offer-card text-center p-4 bg-white text-dark rounded-3">
+                        <div class="offer-badge">-30%</div>
+                        <img src="img/pexels-vi-t-anh-nguy-n-2150409023-33302611.jpg" alt="Oferta 2x1" class="img-fluid rounded mb-3">
+                        <h3>2x1 en Camisetas</h3>
+                        <p>Lleva 2 camisetas y paga solo 1</p>
+                        <button class="btn btn-primary">Ver Oferta</button>
+                    </div>
+                </div>
+                <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="offer-card text-center p-4 bg-white text-dark rounded-3">
+                        <div class="offer-badge">-50%</div>
+                        <img src="img/pexels-deniz-karbas-721197515-35728503.jpg" alt="Outlet Verano" class="img-fluid rounded mb-3">
+                        <h3>Outlet de Verano</h3>
+                        <p>Hasta 50% de descuento en seleccionados</p>
+                        <button class="btn btn-primary">Ver Oferta</button>
+                    </div>
+                </div>
+                <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="offer-card text-center p-4 bg-white text-dark rounded-3">
+                        <div class="offer-badge">ENVÍO GRATIS</div>
+                        <img src="img/portrait-young-couple-yellow.jpg" alt="Envío Gratis" class="img-fluid rounded mb-3">
+                        <h3>Envío Gratis</h3>
+                        <p>En compras mayores a $50</p>
+                        <button class="btn btn-primary">Ver Oferta</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios con Slick Carousel -->
+    <section id="testimonios" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Lo que dicen nuestros clientes</h2>
+                <p class="lead">Experiencias reales de gente como tú</p>
+            </div>
+            <div class="testimonials-slick">
+                <div class="testimonial-slide">
+                    <div class="testimonial-card text-center p-4 bg-white rounded-3 shadow">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-4">"Excelente calidad y servicio. Las prendas son exactamente como las describen, ¡me encanta comprar aquí!"</p>
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/pexels-vi-t-anh-nguy-n-2150409023-33302611.jpg" alt="Cliente" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0">María González</h6>
+                                <small class="text-muted">Cliente frecuente</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card text-center p-4 bg-white rounded-3 shadow">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-4">"El envío fue súper rápido y la atención al cliente es inmejorable. Totalmente recomendado."</p>
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/pexels-fizaguirre-29920855.jpg" alt="Cliente" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0">Carlos Rodríguez</h6>
+                                <small class="text-muted">Cliente nuevo</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card text-center p-4 bg-white rounded-3 shadow">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star-half-alt text-warning"></i>
+                        </div>
+                        <p class="mb-4">"Me encanta la variedad de estilos que ofrecen. Siempre encuentro algo único para mi guardarropa."</p>
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/pexels-deniz-karbas-721197515-35728503.jpg" alt="Cliente" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0">Ana Martínez</h6>
+                                <small class="text-muted">Cliente VIP</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card text-center p-4 bg-white rounded-3 shadow">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-4">"La calidad de las prendas es excepcional. Definitivamente volveré a comprar más."</p>
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/portrait-young-couple-yellow.jpg" alt="Cliente" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0">Laura Sánchez</h6>
+                                <small class="text-muted">Cliente satisfecha</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card text-center p-4 bg-white rounded-3 shadow">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star-half-alt text-warning"></i>
+                        </div>
+                        <p class="mb-4">"Los precios son competitivos y la calidad es superior. Muy contenta con mi compra."</p>
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/still-life-spring-wardrobe-switch.jpg" alt="Cliente" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0">Roberto Díaz</h6>
+                                <small class="text-muted">Cliente regular</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5 animate__animated animate__fadeInUp">
+                <h2 class="display-5 fw-bold">Contacto</h2>
+                <p class="lead">Estamos aquí para ayudarte</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 animate__animated animate__fadeInLeft">
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+                <div class="col-md-6 animate__animated animate__fadeInRight">
+                    <div class="contact-info p-4">
+                        <h4>Información de Contacto</h4>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Calle Moda, Ciudad, País</span>
+                        </div>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 234 567 890</span>
+                        </div>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@modaurbana.com</span>
+                        </div>
+                        <div class="social-links mt-4">
+                            <h5>Síguenos</h5>
+                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2024 Moda Urbana. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white me-3">Política de Privacidad</a>
+                    <a href="#" class="text-white">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrito de Compras Modal -->
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-shopping-cart"></i> Mi Carrito
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-items">
+                        <!-- Los items del carrito se cargarán dinámicamente -->
+                    </div>
+                    <div class="cart-summary mt-3">
+                        <h4>Total: $<span id="cart-total">0.00</span></h4>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Seguir Comprando</button>
+                    <button type="button" class="btn btn-primary" id="checkout-btn">
+                        <i class="fas fa-credit-card"></i> Proceder al Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Librerías JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
